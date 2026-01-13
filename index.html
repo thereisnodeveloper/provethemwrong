@@ -4,98 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- Preconnect -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://api.hsforms.com">
-  
-  <!-- Primary Meta -->
-  <title>Prove Them Wrong | Software Development & Developer Academy | Durham, NC</title>
-  <meta name="title" content="Prove Them Wrong | Software Development & Developer Academy | Durham, NC">
-  <meta name="description" content="Social enterprise software agency + developer academy in Durham, NC. Custom software, AI apps, mobile development. Enhanced support for nonprofits & underserved businesses. Launch your tech career.">
-  <meta name="keywords" content="software development, web development, Durham NC, Raleigh NC, Triangle, developer academy, coding bootcamp, nonprofit technology, POC-led business, social enterprise">
-  <meta name="author" content="Prove Them Wrong">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://provethemwrong.now">
-  
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://provethemwrong.now">
-  <meta property="og:title" content="Prove Them Wrong | Software Development & Developer Academy">
-  <meta property="og:description" content="Social enterprise software agency + developer academy. Custom software, AI apps, mobile development. Enhanced discounts for nonprofits & POC-led businesses.">
-  <meta property="og:image" content="https://provethemwrong.now/og-image.png">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="Prove Them Wrong">
-  
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://provethemwrong.now">
-  <meta property="twitter:title" content="Prove Them Wrong | Software Development & Developer Academy">
-  <meta property="twitter:description" content="Social enterprise software agency + developer academy. Custom software, AI apps, mobile development. Enhanced discounts for nonprofits & POC-led businesses.">
-  <meta property="twitter:image" content="https://provethemwrong.now/og-image.png">
-  
-  <!-- Geo -->
-  <meta name="geo.region" content="US-NC">
-  <meta name="geo.placename" content="Durham">
-  <meta name="geo.position" content="35.9940;-78.8986">
-  <meta name="ICBM" content="35.9940, -78.8986">
-  
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Prove Them Wrong",
-    "alternateName": "PTW",
-    "description": "Social enterprise software agency and developer academy providing custom software development, AI applications, and mobile development with enhanced support for nonprofits and underserved businesses.",
-    "url": "https://provethemwrong.now",
-    "logo": "https://provethemwrong.now/logo.png",
-    "image": "https://provethemwrong.now/og-image.png",
-    "telephone": "+1-574-298-4881",
-    "email": "hello@provethemwrong.now",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Durham",
-      "addressRegion": "NC",
-      "addressCountry": "US"
-    },
-    "areaServed": [
-      {"@type": "City", "name": "Durham"},
-      {"@type": "City", "name": "Raleigh"},
-      {"@type": "City", "name": "Chapel Hill"}
-    ],
-    "priceRange": "$2,500 - $7,000",
-    "sameAs": ["https://www.linkedin.com/in/eugene-s-59352b1a4/"],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Software Development Services",
-      "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom Software Development"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI-Enabled Applications"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile App Development"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CRM Integration"}}
-      ]
-    }
-  }
-  </script>
-  
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-  
-  <!-- Styles -->
-  <link rel="stylesheet" href="styles/main.css">
-  
-  <!-- GA4 Placeholder -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
+  <!-- PTW Head Component will inject all meta tags, fonts, styles, and analytics -->
+  <!-- Configuration is loaded from config/site.config.js -->
+  <!-- Override any setting with attributes on the ptw-head element -->
 </head>
 <body>
+    <ptw-head
+    title="Custom Page Title"
+    description="Custom meta description"
+    keywords="custom, keywords"
+    og-title="Custom OG Title"
+    og-description="Custom OG Description"
+    og-image="/custom-image.png"
+    twitter-title="Custom Twitter Title"
+    twitter-description="Custom Twitter Description"
+    twitter-image="/custom-image.png"
+    canonical="https://custom-url.com"
+    robots="noindex, nofollow"
+    ga-id="G-CUSTOM-ID"
+  ></ptw-head>
+
   <!-- Navigation -->
   <ptw-nav></ptw-nav>
 

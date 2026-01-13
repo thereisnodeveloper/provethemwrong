@@ -378,6 +378,71 @@ nav {
 }
 
 /* ==========================================================================
+   7. Team Styles
+   ========================================================================== */
+
+.teams-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-content: center;
+  justify-content: center;
+}
+
+.team-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 40px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  min-width: 350px
+}
+
+  
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 0;
+  background: var(--yellow);
+  transition: height 0.4s ease;
+}
+
+.team-card:hover {
+  background: rgba(255,255,255,0.06);
+  transform: translateY(-8px);
+  border-color: var(--yellow);
+}
+
+.team-card:hover::before { 
+  height: 100%; 
+}
+
+.team-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.team-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  color: var(--yellow);
+}
+
+.team-desc {
+  color: rgba(255,255,255,0.7);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+
+/* ==========================================================================
    8. Labs Styles
    ========================================================================== */
 

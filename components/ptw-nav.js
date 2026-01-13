@@ -18,15 +18,18 @@ class PTWNav extends HTMLElement {
       <nav>
         <div class="container nav-inner">
           <div class="logo">
-            <span class="blue">PROVE</span> 
-            <span class="purple">THEM</span> 
-            <span class="red">WRONG</span>
+            <a href="/">
+              <span class="blue">PROVE</span>
+              <span class="purple">Them</span>
+              <span class="red">Wrong</span>
+            </a>
           </div>
           <ul class="nav-links">
-            <li><a href="#services">Services</a></li>
-            <li><a href="#labs">PTW Labs</a></li>
-            <li><a href="#academy">Academy</a></li>
-            <li><a href="#about">About</a></li>
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/#labs">PTW Labs</a></li>
+            <li><a href="/#academy">Academy</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/team">Team</a></li>
           </ul>
           <a href="#contact" class="nav-cta">GET STARTED</a>
           <div class="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
@@ -92,3 +95,4 @@ class PTWNav extends HTMLElement {
 }
 
 customElements.define('ptw-nav', PTWNav);
+
