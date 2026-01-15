@@ -177,7 +177,7 @@ class PTWHead extends HTMLElement {
     }));
 
     // Stylesheet
-    fragment.appendChild(this.createElement('link', { rel: 'stylesheet', href: 'styles/main.css' }));
+    fragment.appendChild(this.createElement('link', { rel: 'stylesheet', href: '../styles/main.css' }));
 
     // Google Analytics
     if (analytics.googleAnalyticsId && analytics.googleAnalyticsId !== 'G-XXXXXXXXXX') {

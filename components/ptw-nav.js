@@ -27,8 +27,8 @@ class PTWNav extends HTMLElement {
           <ul class="nav-links">
             <li><a href="/#services">Services</a></li>
             <li><a href="/#labs">PTW Labs</a></li>
-            <li><a href="/#academy">Academy</a></li>
-            <li><a href="/#about">About</a></li>
+            <li><a href="/academy">Academy</a></li>
+            <li><a href="/about">About</a></li>
             <li><a href="/team">Team</a></li>
           </ul>
           <a href="#contact" class="nav-cta">GET STARTED</a>
