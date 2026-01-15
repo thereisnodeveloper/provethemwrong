@@ -46,7 +46,7 @@ class PTWAcademy extends HTMLElement {
     ];
 
     this.innerHTML = `
-      <section id="academy" class="academy-hero">
+      <section id="academy" class="academy-hero section">
         <div class="container">
           <p class="section-label">Developer Academy</p>
           <h2 class="section-title" style="margin-bottom: 32px;">LAUNCH YOUR CAREER</h2>

@@ -2,6 +2,7 @@
  * PTW Team Component
  * Team section with grid of team member cards
  */
+
 class PTWTeam extends HTMLElement {
   constructor() {
     super();
@@ -16,27 +17,27 @@ class PTWTeam extends HTMLElement {
       {
         icon: '👑',
         title: 'Head Honcho',
-        teamname: 'Godlike'
+        teamname: 'Eugene'
       },
       {
         icon: '📣',
         title: 'PR and HR',
-        teamname: 'Pathfinder'
+        teamname: 'Margie'
       },
       {
         icon: '🤖',
         title: 'Product Engineer',
-        teamname: '711'
+        teamname: 'Aaron'
       },
       {
         icon: '🤖',
         title: 'Product Engineer',
-        teamname: 'Cyberlord'
+        teamname: 'Nick'
       },
       {
         icon: '🤖',
         title: 'Product Engineer',
-        teamname: 'karmaex'
+        teamname: 'London'
       }
     ];
 

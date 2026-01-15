@@ -36,9 +36,9 @@ class PTWFooter extends HTMLElement {
             <div class="footer-col">
               <h4>FOR DEVELOPERS</h4>
               <ul>
-                <li><a href="#academy">Join Academy</a></li>
-                <li><a href="#labs">PTW Labs</a></li>
-                <li><a href="#contact">Apply Now</a></li>
+                <li><a href="/academy">Join Academy</a></li>
+                <li><a href="/labs">PTW Labs</a></li>
+                <li><a href="/contact">Apply Now</a></li>
               </ul>
             </div>
             <div class="footer-col">

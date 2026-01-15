@@ -488,7 +488,6 @@ nav {
 
 .academy-hero {
   text-align: center;
-  padding: 80px 0;
   background: linear-gradient(180deg, var(--black) 0%, rgba(139,83,255,0.15) 50%, var(--black) 100%);
 }
 
