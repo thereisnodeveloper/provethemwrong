@@ -25,6 +25,7 @@ class PTWContact extends HTMLElement {
                 <li>📧 <a href="mailto:hello@provethemwrong.now">hello@provethemwrong.now</a></li>
                 <li>📍 Durham, NC (Triangle Area)</li>
                 <li>🔗 <a href="https://www.linkedin.com/in/eugene-s-59352b1a4/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><ptw-coffee></ptw-coffee></li>
               </ul>
             </div>
             

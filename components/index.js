@@ -13,6 +13,7 @@ import './ptw-marquee.js';
 import './ptw-services.js';
 import './ptw-labs.js';
 import './ptw-academy.js';
+import './ptw-coffee.js';
 import './ptw-manifesto.js';
 import './ptw-team.js';
 import './ptw-audience.js';
